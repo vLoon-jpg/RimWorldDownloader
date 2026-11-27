@@ -4,3 +4,7 @@ rimworld_mods/
 __pycache__/
 *.pyc
 graphify-out/
+
+# Local agent notes (private)
+.hermes/
+.hermes.md
